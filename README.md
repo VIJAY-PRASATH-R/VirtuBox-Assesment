@@ -4,10 +4,10 @@ Submission for the **Trainee, Client Success** role at **VirtuBox Infotech Pvt. 
 Assessment window: 1 December 2026, 11:00 AM to 11:00 PM.
 
 ## Candidate
-- **Name:** [Your full name]
-- **Institute:** [Your college name]
-- **Email:** vijayprasathofficial@gmail.com
-- **Contact:** [Your phone number]
+- **Name:** Vijay Prasath R
+- **Institute:** KIT-Kalaignarkarunanidhi Institute of Technology-Coimbatore
+- **Email:** kit27.am58@gmail.com
+- **Contact:** +91 7339382010
 
 ## Files in this repository
 | File | Description |
